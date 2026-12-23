@@ -6,13 +6,13 @@ DATA BLOCKER DATASHEET
 PİN 1 (VCC _ GİRİŞ GERİLİMİ = 5V)
 PİN 2 (DATA VERİ İLETİŞİM YOLU _ TX RX)
 PİN 3 (DATA VERİ İLETİŞİM YOLU _ RX TX)
-PİN 4 (GND _ GİRİŞ GERİLİMİ = "NÖTR")
+PİN 4 (GND _ GİRİŞ GERİLİMİ = "GND")
 }
 
 { // ÇIKIŞ USB PORT SHEET
 
 PİN 1 (VCC _ GİRİŞ GERİLİMİ = 5V)
-PİN 2 (GND _ GİRİŞ GERİLİMİ = "NÖTR")
+PİN 2 (GND _ GİRİŞ GERİLİMİ = "GND")
 }
 
 TEKNİK BİLGİLER
